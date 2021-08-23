@@ -9,7 +9,7 @@
     "watch-test": "export TEST_ENV=true; mocha --exit -R nyan -w --recursive tests/",
     "coverage": "nyc npm test",
     "lint": "eslint lib/ tests/",
-    "build-types": "tsc lib/index.js --declaration --allowJs --emitDeclarationOnly --outDir types"
+    "build-types": "node init && tsc lib/index.js --declaration --allowJs --emitDeclarationOnly --outDir types"
   },
   "repository": {
     "type": "git",
