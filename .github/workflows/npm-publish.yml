@@ -7,6 +7,9 @@ on:
 
 jobs:
   publish:
+    permissions:
+      contents: read
+      id-token: write
     uses: janis-commerce/.github/.github/workflows/npm-publish.yml@master
     with:
       build-types: true
